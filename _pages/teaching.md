@@ -3,6 +3,7 @@ layout: page
 permalink: /teaching/
 title: teaching
 nav: true
+nav_order: 3
 ---
 
 **[Data Science for Cognitive Neuroscience](https://denizenslab.github.io/teaching/courses/DS_CogNeuro/)** <br>

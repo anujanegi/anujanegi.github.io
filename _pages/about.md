@@ -8,11 +8,17 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  # address: >
-    # <p>Berlin, Germany</p>
-news: true  # includes a list of news items
+
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true  # includes social icons at the bottom of the page
+social: true # includes social icons at the bottom of the page
+
+announcements:
+  enabled: true # includes a list of news items
+  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  limit: # leave blank to include all the news in the `_news` folder
+
+latest_posts:
+  enabled: false
 ---
 
 I'm a PhD candidate at [Denizens Lab](https://denizenslab.github.io/), [TU Berlin](https://www.tu.berlin/en/) advised by [Fatma Deniz](https://www.fatmanet.com/). Currently, I am a visiting researcher at the [Gallant Lab](https://gallantlab.org/people/), UC Berkeley.
