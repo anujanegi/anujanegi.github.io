@@ -21,7 +21,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm a PhD candidate at [Denizens Lab](https://denizenslab.github.io/), [TU Berlin](https://www.tu.berlin/en/) advised by [Fatma Deniz](https://www.fatmanet.com/) and [Alex Huth](https://alexhuth.github.io/). In 2025-26, I was a visiting researcher at the [Gallant Lab](https://gallantlab.org/people/), UC Berkeley.
+I'm a PhD candidate at [TU Berlin](https://www.tu.berlin/coco/) advised by [Fatma Deniz](https://www.fatmanet.com/) and [Alex Huth](https://alexhuth.github.io/). In 2025-26, I was a visiting researcher at the [Gallant Lab](https://gallantlab.org/people/), UC Berkeley.
 
 My research focuses on aligning language representations in brains and models, using one to better understand and improve the other.
 
