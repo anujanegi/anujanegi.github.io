@@ -21,7 +21,7 @@ latest_posts:
   enabled: false
 ---
 
-I'm a PhD candidate at [Denizens Lab](https://denizenslab.github.io/), [TU Berlin](https://www.tu.berlin/en/) advised by [Fatma Deniz](https://www.fatmanet.com/). Currently, I am a visiting researcher at the [Gallant Lab](https://gallantlab.org/people/), UC Berkeley.
+I'm a PhD candidate at [Denizens Lab](https://denizenslab.github.io/), [TU Berlin](https://www.tu.berlin/en/) advised by [Fatma Deniz](https://www.fatmanet.com/) and [Alex Huth](https://alexhuth.github.io/). In 2025-26, I was a visiting researcher at the [Gallant Lab](https://gallantlab.org/people/), UC Berkeley.
 
 My research focuses on aligning language representations in brains and models, using one to better understand and improve the other.
 
@@ -29,4 +29,4 @@ Before this, I did my masters in Computational Neuroscience at [BCCN Berlin](htt
 
 I'm passionate about science communication and outreach. Currently, I'm organizing [SoapBox Science Berlin](https://berlinsoapboxscience.wordpress.com/team/) and the [German Neuroscience Olympiad](https://neurowissenschaften-olympiade.de/locations/dno-berlin/).
 
-*On the lookout for an internship - fall/winter 2026, any leads are welcome!*
+*On the lookout for an internship - spring 2027, any leads are welcome!*
